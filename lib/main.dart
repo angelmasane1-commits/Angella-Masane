@@ -11,7 +11,7 @@ Future<void> main() async {
   // Initialise Supabase
   await Supabase.initialize(
     url: SupabaseConfig.url,
-    anonKey: SupabaseConfig.anonKey, // use publishableKey once you have the key
+    publishableKey: SupabaseConfig.publishableKey,
     debug: false,
   );
 
